@@ -1,0 +1,135 @@
+/* Tailwind v4 Compatible - Enhanced Styles */
+
+/* 1. Base Typography with manual media queries to avoid @apply errors */
+.text-display {
+  @apply font-bold leading-tight;
+  font-size: 2.25rem; /* Default mobile (text-4xl) */
+}
+@media (min-width: 640px) { .text-display { font-size: 3rem; } }
+@media (min-width: 768px) { .text-display { font-size: 3.75rem; } }
+
+.text-heading {
+  @apply font-bold;
+  font-size: 1.5rem;
+}
+@media (min-width: 640px) { .text-heading { font-size: 1.875rem; } }
+
+/* 2. Glass Cards (Deep-Sea Glass Design) */
+.glass-card {
+  background: rgba(255, 255, 255, 0.05); /* bg-white/5 */
+  backdrop-filter: blur(16px); /* backdrop-blur-2xl */
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1); /* border-white/10 */
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.5); /* shadow-[0_0_40px_rgba(0,0,0,0.5)] */
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.5rem; /* rounded-3xl */
+}
+
+.glass-card::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(45deg, rgba(6, 182, 212, 0.3), rgba(124, 58, 237, 0.3), rgba(6, 182, 212, 0.3)); /* cyber-cyan to cyber-purple to cyber-cyan */
+  z-index: -1;
+  border-radius: inherit;
+}
+
+.glass-card:hover {
+  box-shadow: 0 12px 40px rgba(6, 182, 212, 0.4), inset 0 0 25px rgba(6, 182, 212, 0.2); /* cyber-cyan glow */
+  border: 1px solid rgba(6, 182, 212, 0.6); /* cyber-cyan border */
+  transform: translateY(-2px);
+}
+
+/* 3. Enhanced Buttons */
+.enhanced-btn {
+  position: relative;
+  overflow: hidden;
+  transition: all 300ms ease-in-out;
+  transform: translateZ(0);
+  will-change: transform, box-shadow;
+  @apply flex justify-center items-center px-6 py-3 rounded-xl font-bold uppercase tracking-wider;
+}
+
+.enhanced-btn-primary {
+  background: linear-gradient(to right, rgb(var(--background)), rgb(var(--cyber-purple)));
+  @apply text-white;
+}
+
+.enhanced-btn-secondary {
+  background: linear-gradient(to right, rgb(var(--cyber-cyan)), #3b82f6);
+  @apply text-white;
+}
+
+/* Cyber Glow Animation for Cards */
+.cyber-card {
+  position: relative;
+  @apply transition-all duration-300;
+}
+
+.cyber-card:hover::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(45deg, rgba(var(--cyber-cyan), 0.3), rgba(var(--cyber-purple), 0.3), rgba(var(--cyber-cyan), 0.3));
+  background-size: 400%;
+  z-index: -1;
+  border-radius: inherit;
+  animation: glowing 20s linear infinite;
+  opacity: 1;
+}
+
+@keyframes glowing {
+  0% { background-position: 0 0; }
+  50% { background-position: 400% 0; }
+  100% { background-position: 0 0; }
+}
+
+/* 4. Animations */
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+/* Cyber Button Styles */
+.cyber-button {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.shadow-cyber {
+  box-shadow: 0 4px 20px rgba(6, 182, 212, 0.3);
+}
+
+.shadow-cyber-intense {
+  box-shadow: 0 6px 25px rgba(6, 182, 212, 0.5), 0 0 15px rgba(6, 182, 212, 0.2);
+}
+
+.shadow-cyber-magenta {
+  box-shadow: 0 4px 20px rgba(124, 58, 237, 0.3);
+}
+
+.animate-glow-pulse {
+  animation: glowPulse 2s infinite alternate;
+}
+
+@keyframes glowPulse {
+  from {
+    box-shadow: 0 0 5px rgba(6, 182, 212, 0.3);
+  }
+  to {
+    box-shadow: 0 0 20px rgba(6, 182, 212, 0.6), 0 0 30px rgba(6, 182, 212, 0.4);
+  }
+}
+
+/* Scrollbar Styles */
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 240, 255, 0.5) transparent;
+}

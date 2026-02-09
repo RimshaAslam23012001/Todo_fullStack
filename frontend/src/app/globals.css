@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+/* Modern Deep-Sea Glass theme variables */
+@theme {
+  --color-slate-50: #f8fafc;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-900: #0f172a;
+  --color-slate-950: #020617;
+  --color-cyan-500: #06b6d4;
+  --color-rose-500: #f43f5e;
+}
+
+/* Root variables for your components logic */
+:root {
+  --background: 2, 6, 23; /* slate-950 - Deepest Midnight Blue */
+  --text-primary: 248, 250, 252; /* slate-50 */
+  --text-secondary: 203, 213, 225; /* slate-300 */
+  --aqua-primary: 6, 182, 212; /* cyan-500 */
+  --glass-bg: 255, 255, 255;
+  --glass-border: 255, 255, 255;
+  --cyber-cyan: 6, 182, 212;
+  --cyber-purple: 124, 58, 237;
+}
+
+/* Base Body Styling */
+html,
+body {
+  background-color: #020617; /* Deepest Midnight Blue */
+  color: rgb(var(--text-primary)); /* Always Slate-50 */
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', 'Poppins', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+/* Deep-Sea Glassmorphism effect class */
+.deep-sea-card {
+  background: rgba(255, 255, 255, 0.05); /* bg-white/5 */
+  backdrop-filter: blur(16px); /* backdrop-blur-2xl */
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1); /* border-white/10 */
+  border-radius: 1.5rem; /* rounded-3xl */
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.5); /* shadow-[0_0_40px_rgba(0,0,0,0.5)] */
+}
+
+/* Input Field Styles */
+.input-field {
+  background: rgba(15, 23, 42, 0.5); /* bg-slate-900/50 */
+  backdrop-filter: blur(4px); /* backdrop-blur-sm */
+  border: 1px solid rgba(255, 255, 255, 0.2); /* border-white/20 */
+  color: #FFFFFF; /* White text inside inputs */
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  width: 100%;
+  transition: all 0.2s ease;
+}
+
+.input-field::placeholder {
+  color: #94A3B8; /* Placeholder text color */
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: rgba(6, 182, 212, 0.5); /* Aqua focus */
+  box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.2);
+}
+
+/* Typography */
+.text-primary {
+  color: rgb(var(--text-primary)); /* #F8FAFC */
+}
+
+.text-secondary {
+  color: rgb(var(--text-secondary)); /* #CBD5E1 */
+}
+
+.text-aqua {
+  color: rgb(var(--aqua-primary)); /* #06b6d4 */
+}
+
+/* Aqua Glowing Heading */
+.aqua-glow {
+  background: linear-gradient(135deg, #06b6d4, #0ea5e9, #0284c7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-transparent: true;
+  position: relative;
+}
+
+.aqua-glow::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: inherit;
+  filter: blur(20px);
+  opacity: 0.3;
+  z-index: -1;
+}
+
+/* Oceanic Empty State */
+.oceanic-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  text-align: center;
+  color: rgb(var(--text-secondary));
+}
+
+/* Animation */
+.animate-fade-in-down {
+  animation: fadeInDown 0.3s ease-out;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
