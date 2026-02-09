@@ -1,0 +1,161 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.manifest
+*.spec
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/modules/
+.pytest_cache/
+.hypothesis/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# FastAPI/Backend
+*.db
+*.db-journal
+.env
+.env.local
+.env.dev
+.env.production
+instance/
+.webassets-cache
+celerybeat-schedule
+celerybeat.pid
+
+# Node.js/JavaScript/TypeScript
+node_modules/
+dist/
+build/
+*.min.js
+*.min.css
+coverage/
+.nyc_output/
+.nyc_coverage/
+.jest/
+jest/
+.eslintcache
+.pnp/
+.pnp.js
+.prismagraphql
+.next/
+.nuxt/
+.vuepress/dist/
+.cache/
+.serverless/
+.svelte-kit/
+.output/
+standalone/
+.vercel/
+.netlify/
+.nitro/
+app-build/
+public-build/
+
+# Environment variables
+.env*
+!.env.example
+.env.local
+.env.development
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Icon?
+com.apple.timemachine.donotpresent
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.settings/
+.metadata/
+.c9/
+*.tmproj
+nbproject/
+
+# Logs
+logs/
+*.log
+
+# Runtime
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Documentation
+docs/_build/
+
+# Testing
+.pytest_cache/
+.hypothesis/
+.coverage*
+
+# Database
+*.sqlite
+*.sqlite3
+
+# Secrets
+secrets/
+*.key
+*.pem
+*.crt
+*.cert
+*.secret
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# CI/CD
+.semaphore/
+.github/workflows/
+.circleci/
+
+# Docker
+.docker/
+docker-compose*.yaml
+docker-compose*.yml
